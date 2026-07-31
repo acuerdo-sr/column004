@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>【2026年10月〜12月】人事労務 4つの改定まとめ｜カスハラ・労働条件通知書・最低賃金・こども性暴力防止法｜アクエルド社会保険労務士法人</title>
+<meta name="description" content="2026年10月から12月にかけて対応が必要な4つの改定（カスタマーハラスメント対策の義務化、パート・有期の労働条件通知書の明示事項追加、令和8年度の最低賃金改定、こども性暴力防止法）を、対象事業者・時期・やることの順に社労士が整理しました。自社に関係する対応がその場で確認できます。" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="【2026年10月〜12月】人事労務 4つの改定まとめ｜アクエルド社会保険労務士法人" />
+<meta property="og:description" content="カスハラ対策・労働条件通知書・最低賃金・こども性暴力防止法。自社に関係する対応を、施行前に整理しておきましょう。" />
+<meta property="og:locale" content="ja_JP" />
+<meta name="robots" content="index,follow" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@700&display=swap" rel="stylesheet" />
+<style>
+/* ===================================================================
+   アクエルド社会保険労務士法人 / 令和8年 秋冬改定まとめ（ハブページ）
+   - アイコンは外部CDNを使わずインラインSVGスプライトで完結
+   - オレンジ(--accent)はCTA専用。テーマ色はラベル・細線・小アイコンのみ
+   =================================================================== */
+:root{
+  /* ベース */
+  --dark:#14172a; --dark2:#1b2140; --navy:#0f3460;
+  --text:#1e2333; --text-sub:#4b5162; --text-light:#8a8f9e;
+  --border:#e5e7ef; --border-strong:#cfd3e0;
+  --white:#fff; --bg:#f6f7fa; --bg2:#eef0f6;
+
+  /* CTA専用色（テーマ色には使わない） */
+  --accent:#e8720c; --accent-dark:#c9610a; --accent-bg:#fff5ec;
+
+  /* テーマ識別色（小面積のみ） */
+  --t1:#c0304a; --t1-bg:#fdf0f2;   /* カスハラ    ローズ */
+  --t2:#6b3fa0; --t2-bg:#f5f0fc;   /* 通知書      パープル */
+  --t3:#17669e; --t3-bg:#eef5fb;   /* 最低賃金    ブルー */
+  --t4:#1a7a55; --t4-bg:#eef7f2;   /* こども      グリーン */
+
+  --ok:#1e9e5a; --warn:#b8860b; --warn-bg:#fdf8e8;
+
+  --radius:12px; --radius-sm:8px;
+  --shadow-sm:0 1px 3px rgba(20,23,42,.07);
+  --shadow-md:0 6px 24px rgba(20,23,42,.09);
+  --header-h:64px; --nav-h:52px;
+  --ease:.22s ease;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:16px;scroll-behavior:smooth}
+body{
+  font-family:'Noto Sans JP',sans-serif;color:var(--text);background:var(--white);
+  line-height:1.8;overflow-x:hidden;-webkit-text-size-adjust:100%;font-feature-settings:"palt";
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+table{border-collapse:collapse;width:100%}
+.container{width:100%;max-width:1060px;margin:0 auto;padding:0 20px}
+.icon{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.pc-only{display:inline}
+.sp-only{display:none}
+
+/* ============ HEADER ============ */
+.header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(20,23,42,.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;height:var(--header-h)}
+.header-brand{display:flex;align-items:center;gap:10px;min-width:0}
+.header-brand img{height:36px;width:36px;object-fit:cover;border-radius:50%;flex-shrink:0}
+.header-brand-name{font-size:.8rem;font-weight:700;color:rgba(255,255,255,.94);line-height:1.35;letter-spacing:.02em}
+.header-brand-name small{display:block;font-size:.58rem;font-weight:500;color:rgba(255,255,255,.5);letter-spacing:.16em}
+.header-actions{display:flex;align-items:center;gap:10px}
+.header-cta{display:inline-flex;align-items:center;gap:7px;background:var(--accent);color:#fff;font-size:.82rem;font-weight:700;padding:10px 20px;border-radius:50px;transition:background var(--ease)}
+.header-cta:hover{background:var(--accent-dark)}
+.header-tel{display:none;align-items:center;gap:6px;color:rgba(255,255,255,.9);font-size:.82rem;font-weight:700;border:1px solid rgba(255,255,255,.25);padding:9px 16px;border-radius:50px}
+
+/* ============ THEME NAV (sticky) ============ */
+/* ハブでは目次、子ページでは横移動メニューとして同じマークアップを使い回す */
+.themenav{position:sticky;top:var(--header-h);z-index:900;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);transition:box-shadow var(--ease)}
+.themenav.stuck{box-shadow:0 4px 18px rgba(20,23,42,.08)}
+.themenav-inner{display:flex;align-items:center;gap:8px;height:var(--nav-h);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.themenav-inner::-webkit-scrollbar{display:none}
+.themenav-home{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;font-weight:700;color:var(--text-sub);padding:8px 12px;border-radius:50px;white-space:nowrap;flex-shrink:0}
+.themenav-home .icon{width:.95em;height:.95em}
+.themenav-sep{width:1px;height:20px;background:var(--border-strong);flex-shrink:0}
+.themenav-link{display:inline-flex;align-items:center;gap:7px;font-size:.8rem;font-weight:700;color:var(--text-sub);padding:9px 14px;border-radius:50px;white-space:nowrap;flex-shrink:0;border:1px solid var(--border);background:var(--white);transition:var(--ease)}
+.themenav-link .dot{width:8px;height:8px;border-radius:50%;background:var(--tc);flex-shrink:0}
+.themenav-link .d{font-size:.7rem;font-weight:700;color:var(--text-light)}
+.themenav-link:hover{border-color:var(--tc);color:var(--text)}
+.themenav-link.active{background:var(--tc-bg);border-color:var(--tc);color:var(--tc)}
+.themenav-link.active .d{color:var(--tc)}
+[data-t="1"]{--tc:var(--t1);--tc-bg:var(--t1-bg)}
+[data-t="2"]{--tc:var(--t2);--tc-bg:var(--t2-bg)}
+[data-t="3"]{--tc:var(--t3);--tc-bg:var(--t3-bg)}
+[data-t="4"]{--tc:var(--t4);--tc-bg:var(--t4-bg)}
+
+/* ============ HERO ============ */
+.hero{position:relative;padding:calc(var(--header-h) + 44px) 0 44px;background:linear-gradient(155deg,var(--dark) 0%,var(--dark2) 60%,var(--navy) 100%);color:#fff;overflow:hidden}
+.hero::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:52px 52px;pointer-events:none;mask-image:linear-gradient(to bottom,rgba(0,0,0,.7),transparent 80%);-webkit-mask-image:linear-gradient(to bottom,rgba(0,0,0,.7),transparent 80%)}
+.hero-content{position:relative;z-index:1}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:.08em;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:7px 16px;border-radius:50px;margin-bottom:20px}
+.hero-title{font-family:'Noto Serif JP',serif;font-size:clamp(1.45rem,4.4vw,2.35rem);font-weight:700;line-height:1.5;letter-spacing:.01em;margin-bottom:16px}
+.hero-title em{font-style:normal;color:#ffb066}
+.hero-sub{font-size:clamp(.88rem,1.9vw,1rem);color:rgba(255,255,255,.72);line-height:1.95;margin-bottom:28px;max-width:760px}
+
+/* ヒーロー内 4テーマカード（時系列） */
+.hero-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:26px}
+.hero-card{position:relative;display:flex;flex-direction:column;gap:8px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:16px 14px 14px;transition:var(--ease)}
+.hero-card::before{content:'';position:absolute;top:0;left:14px;right:14px;height:3px;border-radius:0 0 3px 3px;background:var(--tc)}
+.hero-card:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);transform:translateY(-2px)}
+.hero-card-date{font-size:1.05rem;font-weight:900;color:#fff;letter-spacing:.02em;line-height:1.3}
+.hero-card-date span{font-size:.68rem;font-weight:700;color:rgba(255,255,255,.6);display:block;letter-spacing:.06em}
+.hero-card-name{font-size:.9rem;font-weight:700;color:#fff;line-height:1.5}
+.hero-card-scope{margin-top:auto;font-size:.68rem;font-weight:700;padding:4px 9px;border-radius:4px;align-self:flex-start;line-height:1.4}
+.scope-all{background:rgba(255,255,255,.16);color:#fff}
+.scope-ltd{background:rgba(255,176,102,.2);color:#ffcc99;border:1px solid rgba(255,176,102,.4)}
+
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-size:.94rem;font-weight:700;padding:15px 30px;border-radius:50px;transition:var(--ease);border:none;cursor:pointer;font-family:inherit;text-align:center;line-height:1.5}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 20px rgba(232,114,12,.3)}
+.btn-primary:hover{background:var(--accent-dark);transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.06);color:#fff;border:1.5px solid rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.55)}
+.hero-note{font-size:.74rem;color:rgba(255,255,255,.5);line-height:1.75}
+
+/* ============ SECTION 共通 ============ */
+.section{padding:56px 0}
+.section.alt{background:var(--bg)}
+.section-head{margin-bottom:28px}
+.section-label{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.14em;color:var(--accent);margin-bottom:8px}
+.section-title{font-family:'Noto Serif JP',serif;font-size:clamp(1.25rem,3.2vw,1.75rem);font-weight:700;line-height:1.5;letter-spacing:.01em}
+.section-desc{font-size:.9rem;color:var(--text-sub);margin-top:10px;line-height:1.9}
+
+/* ============ 早見表 ============ */
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);background:var(--white);-webkit-overflow-scrolling:touch}
+.hayami{min-width:840px;font-size:.86rem}
+.hayami th,.hayami td{padding:14px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}
+.hayami thead th{background:var(--dark);color:#fff;font-size:.78rem;font-weight:700;letter-spacing:.03em;white-space:nowrap;border-bottom:none}
+.hayami tbody tr:last-child td{border-bottom:none}
+.hayami tbody tr:hover{background:var(--bg)}
+.hayami .th-theme{font-weight:700;color:var(--text);line-height:1.6}
+.hayami .th-theme a{color:var(--tc);text-decoration:underline;text-underline-offset:3px}
+.hayami .th-theme .bar{display:block;width:26px;height:3px;border-radius:2px;background:var(--tc);margin-bottom:8px}
+.hayami td small{display:block;color:var(--text-light);font-size:.76rem;margin-top:3px;line-height:1.6}
+.tag{display:inline-block;font-size:.7rem;font-weight:700;padding:3px 9px;border-radius:4px;line-height:1.5;white-space:nowrap}
+.tag-all{background:var(--bg2);color:var(--text-sub)}
+.tag-ltd{background:var(--warn-bg);color:#8a6200;border:1px solid #e6d9a8}
+.tag-hi{background:#fdecec;color:#c0304a}
+.tag-mid{background:var(--bg2);color:var(--text-sub)}
+.table-note{font-size:.78rem;color:var(--text-light);margin-top:10px;line-height:1.8}
+.scroll-hint{display:none;font-size:.74rem;color:var(--text-light);margin-bottom:8px;align-items:center;gap:5px}
+
+/* ============ チェックリスト ============ */
+.check-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:26px 24px;box-shadow:var(--shadow-sm)}
+.check-list{display:grid;gap:10px;margin-bottom:20px}
+.check-item{display:flex;align-items:flex-start;gap:12px;padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius-sm);cursor:pointer;transition:var(--ease);background:var(--white)}
+.check-item:hover{border-color:var(--border-strong);background:var(--bg)}
+.check-item input{position:absolute;opacity:0;width:0;height:0}
+.check-box{width:22px;height:22px;border:2px solid var(--border-strong);border-radius:5px;flex-shrink:0;margin-top:2px;display:flex;align-items:center;justify-content:center;transition:var(--ease);background:var(--white)}
+.check-box .icon{width:14px;height:14px;color:#fff;opacity:0;stroke-width:3}
+.check-item input:checked ~ .check-box{background:var(--accent);border-color:var(--accent)}
+.check-item input:checked ~ .check-box .icon{opacity:1}
+.check-item input:focus-visible ~ .check-box{outline:2px solid var(--accent);outline-offset:2px}
+.check-item:has(input:checked){border-color:var(--accent);background:var(--accent-bg)}
+.check-text{font-size:.92rem;font-weight:500;line-height:1.7}
+.check-result{border-top:1px dashed var(--border-strong);padding-top:20px}
+.check-result-head{font-size:.88rem;font-weight:700;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.check-result-empty{font-size:.88rem;color:var(--text-light)}
+.result-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.result-chip{display:inline-flex;align-items:center;gap:7px;font-size:.82rem;font-weight:700;padding:8px 14px;border-radius:50px;background:var(--tc-bg);color:var(--tc);border:1px solid var(--tc)}
+.result-chip .dot{width:7px;height:7px;border-radius:50%;background:var(--tc)}
+.check-result-cta{display:none;align-items:center;gap:14px;flex-wrap:wrap;background:var(--accent-bg);border:1px solid #f6d5b4;border-radius:var(--radius-sm);padding:16px 18px}
+.check-result-cta p{font-size:.85rem;color:#8a4b06;line-height:1.75;flex:1;min-width:220px}
+.btn-sm{font-size:.85rem;padding:11px 22px}
+
+/* ============ テーマ詳細（アコーディオン） ============ */
+.details-tools{display:flex;justify-content:flex-end;margin-bottom:12px}
+.toggle-all{display:inline-flex;align-items:center;gap:7px;font-family:inherit;font-size:.8rem;font-weight:700;color:var(--text-sub);background:var(--white);border:1px solid var(--border-strong);border-radius:50px;padding:9px 16px;cursor:pointer;transition:var(--ease);min-height:40px}
+.toggle-all:hover{border-color:var(--text-light);color:var(--text)}
+.toggle-all .icon{width:14px;height:14px;transition:transform var(--ease)}
+.toggle-all[aria-pressed="true"] .icon{transform:rotate(180deg)}
+
+.theme{background:var(--white);border:1px solid var(--border);border-left:4px solid var(--tc);border-radius:var(--radius);margin-bottom:12px;scroll-margin-top:calc(var(--header-h) + var(--nav-h) + 12px);overflow:hidden}
+.theme-h{font-size:1rem;font-weight:400}
+.theme-trigger{display:flex;align-items:flex-start;gap:14px;width:100%;padding:20px 22px;background:none;border:none;font-family:inherit;text-align:left;cursor:pointer;transition:background var(--ease)}
+.theme-trigger:hover{background:var(--tc-bg)}
+.theme-trigger:focus-visible{outline:2px solid var(--tc);outline-offset:-3px}
+.theme-ico{width:44px;height:44px;border-radius:10px;background:var(--tc-bg);color:var(--tc);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.theme-ico .icon{width:22px;height:22px}
+/* 見出しテキストがテーマ名から始まるよう DOM は title を先頭にし、表示順は order で入れ替える */
+.theme-head-text{flex:1;min-width:0;display:flex;flex-direction:column}
+.theme-meta{order:-1;display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:7px}
+.theme-date{font-size:.74rem;font-weight:700;color:#fff;background:var(--tc);padding:4px 10px;border-radius:4px;white-space:nowrap}
+.theme-title{display:block;font-size:1.1rem;font-weight:700;line-height:1.5;color:var(--text)}
+.theme-teaser{display:block;font-size:.83rem;color:var(--text-sub);line-height:1.7;margin-top:5px}
+.theme-chev{width:20px;height:20px;color:var(--text-light);flex-shrink:0;margin-top:12px;transition:transform var(--ease)}
+.theme-trigger[aria-expanded="true"] .theme-chev{transform:rotate(180deg);color:var(--tc)}
+.theme-body{padding:20px 22px;border-top:1px solid var(--border)}
+.theme-body[hidden]{display:none}
+.theme-lead{font-size:.9rem;color:var(--text-sub);line-height:1.95;margin-bottom:18px}
+.theme-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:18px}
+.theme-box{background:var(--bg);border-radius:var(--radius-sm);padding:14px 16px}
+.theme-box h4{font-size:.74rem;font-weight:700;color:var(--text-light);letter-spacing:.08em;margin-bottom:7px}
+.theme-box p{font-size:.86rem;line-height:1.8}
+.todo{background:var(--tc-bg);border-radius:var(--radius-sm);padding:16px 18px;margin-bottom:16px}
+.todo h4{font-size:.78rem;font-weight:700;color:var(--tc);letter-spacing:.05em;margin-bottom:10px;display:flex;align-items:center;gap:7px}
+.todo ol{counter-reset:n;display:grid;gap:8px}
+.todo li{counter-increment:n;position:relative;padding-left:28px;font-size:.87rem;line-height:1.75}
+.todo li::before{content:counter(n);position:absolute;left:0;top:2px;width:19px;height:19px;border-radius:50%;background:var(--tc);color:#fff;font-size:.68rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+.theme-foot{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:14px;border-top:1px solid var(--border)}
+.src-link{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;font-weight:700;color:var(--tc);text-decoration:underline;text-underline-offset:3px}
+.src-link .icon{width:.9em;height:.9em}
+.detail-link{display:inline-flex;align-items:center;gap:6px;font-size:.82rem;font-weight:700;color:#fff;background:var(--tc);padding:9px 18px;border-radius:50px;transition:var(--ease)}
+.detail-link:hover{opacity:.88;transform:translateX(2px)}
+.theme-foot-note{font-size:.76rem;color:var(--text-light);margin-left:auto}
+
+/* 注意ボックス */
+.callout{display:flex;gap:11px;background:var(--warn-bg);border:1px solid #e8dcae;border-radius:var(--radius-sm);padding:13px 15px;margin-bottom:16px}
+.callout .icon{width:18px;height:18px;color:var(--warn);flex-shrink:0;margin-top:3px}
+.callout p{font-size:.83rem;line-height:1.8;color:#6b5310}
+
+/* 最低賃金データブロック */
+.wage{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}
+.wage-cell{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px 16px}
+.wage-cell h4{font-size:.72rem;font-weight:700;color:var(--text-light);letter-spacing:.06em;margin-bottom:6px}
+.wage-cell p{font-size:.75rem;color:var(--text-light);line-height:1.65;margin-top:4px}
+.wage-cell p.wage-num{font-size:1.5rem;font-weight:900;color:var(--t3);line-height:1.25;letter-spacing:.01em;margin-top:0}
+.wage-cell p.wage-num small{font-size:.6em;font-weight:700}
+.wage-cell.est{background:var(--t3-bg);border-color:#bcd7ea}
+.badge-est{display:inline-block;font-size:.66rem;font-weight:700;background:var(--warn-bg);color:#8a6200;border:1px solid #e6d9a8;padding:2px 7px;border-radius:3px;margin-left:6px;vertical-align:middle}
+
+/* ============ スケジュール ============ */
+.timeline{position:relative;padding-left:30px}
+.timeline::before{content:'';position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--border-strong)}
+.tl-item{position:relative;padding-bottom:22px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:'';position:absolute;left:-26px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--white);border:3px solid var(--accent)}
+.tl-item.done::before{border-color:var(--border-strong)}
+.tl-date{font-size:.8rem;font-weight:700;color:var(--accent);margin-bottom:4px;letter-spacing:.02em}
+.tl-item.done .tl-date{color:var(--text-light)}
+.tl-body{font-size:.9rem;line-height:1.85;color:var(--text-sub)}
+.tl-body strong{color:var(--text);font-weight:700}
+
+/* ============ 支援内容 ============ */
+.support{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:22px}
+.support-item{display:flex;gap:11px;align-items:flex-start;background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm);padding:15px 17px}
+.support-item .icon{width:18px;height:18px;color:var(--ok);flex-shrink:0;margin-top:4px}
+.support-item div{font-size:.88rem;line-height:1.7}
+.support-item b{display:block;font-weight:700;margin-bottom:2px}
+.support-item span{font-size:.79rem;color:var(--text-light);line-height:1.65}
+
+/* ============ CTA ============ */
+.cta-section{background:linear-gradient(155deg,var(--dark) 0%,var(--dark2) 60%,var(--navy) 100%);color:#fff}
+.cta-box{text-align:center;max-width:760px;margin:0 auto}
+.cta-logo img{width:64px;height:64px;border-radius:50%;object-fit:cover;margin:0 auto 16px}
+.cta-title{font-family:'Noto Serif JP',serif;font-size:clamp(1.2rem,3.4vw,1.6rem);font-weight:700;margin-bottom:12px;line-height:1.5}
+.cta-desc{font-size:.92rem;color:rgba(255,255,255,.72);line-height:1.95;margin-bottom:24px}
+.cta-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:24px}
+.cta-info{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:20px}
+.cta-chip{display:inline-flex;align-items:center;gap:8px;font-size:.83rem;font-weight:700;color:rgba(255,255,255,.9);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);padding:9px 18px;border-radius:50px}
+.cta-chip .icon{width:15px;height:15px;color:#ffb066}
+.cta-note{font-size:.75rem;color:rgba(255,255,255,.5);line-height:1.85;text-align:left;background:rgba(0,0,0,.18);border-radius:var(--radius-sm);padding:14px 16px}
+
+/* ============ 出典・関連 ============ */
+.sources{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.source-item{display:flex;gap:9px;align-items:flex-start;font-size:.82rem;line-height:1.7;background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm);padding:13px 15px}
+.source-item .icon{width:15px;height:15px;color:var(--text-light);flex-shrink:0;margin-top:4px}
+.source-item a{color:var(--t3);text-decoration:underline;text-underline-offset:3px;word-break:break-all}
+.source-item b{display:block;font-weight:700;margin-bottom:2px}
+.related{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--dark);color:#fff;border-radius:var(--radius);padding:20px 24px;margin-top:22px}
+.related p{font-size:.88rem;line-height:1.7;flex:1;min-width:240px}
+.related p small{display:block;color:rgba(255,255,255,.55);font-size:.76rem;margin-top:3px}
+.related a{display:inline-flex;align-items:center;gap:7px;font-size:.84rem;font-weight:700;color:var(--dark);background:#fff;padding:11px 20px;border-radius:50px;transition:var(--ease)}
+.related a:hover{transform:translateX(2px)}
+
+/* ============ FOOTER ============ */
+.footer{background:#0c0e1a;color:rgba(255,255,255,.55);padding:32px 0 30px;font-size:.8rem}
+.footer-inner{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:center;text-align:center}
+.footer img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.footer-name{color:#fff;font-weight:700;font-size:.9rem;margin-bottom:2px}
+.footer-copy{width:100%;border-top:1px solid rgba(255,255,255,.08);padding-top:16px;margin-top:6px;font-size:.72rem;color:rgba(255,255,255,.35)}
+
+/* ============ 下部固定CTA（スマホのみ） ============ */
+.sticky-cta{display:none;position:fixed;left:0;right:0;bottom:0;z-index:950;background:rgba(20,23,42,.97);backdrop-filter:blur(10px);border-top:1px solid rgba(255,255,255,.1);padding:10px 14px calc(10px + env(safe-area-inset-bottom));gap:8px;transform:translateY(110%);transition:transform .28s ease}
+.sticky-cta.show{transform:translateY(0)}
+.sticky-cta a{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-size:.86rem;font-weight:700;padding:13px 10px;border-radius:50px;min-height:48px}
+.sticky-cta .s-tel{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.28)}
+.sticky-cta .s-main{background:var(--accent);color:#fff}
+
+/* ============ REVEAL ============ */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .5s ease}
+.reveal.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  *{transition-duration:.01ms !important;animation-duration:.01ms !important}
+}
+
+/* ============ TABLET ============ */
+@media (max-width:900px){
+  .hero-cards{grid-template-columns:repeat(2,1fr)}
+  .support{grid-template-columns:1fr}
+  .sources{grid-template-columns:1fr}
+  .wage{grid-template-columns:1fr}
+}
+
+/* ============ MOBILE ============ */
+@media (max-width:640px){
+  :root{--header-h:56px;--nav-h:48px}
+  .pc-only{display:none}
+  .sp-only{display:inline}
+  .container{padding:0 16px}
+  .section{padding:40px 0}
+  body{padding-bottom:76px} /* 下部固定CTA分の余白 */
+
+  .header-brand{min-height:44px}
+  .header-brand-name{font-size:.7rem}
+  .header-brand-name small{display:none}
+  .header-brand img{height:32px;width:32px}
+  .header-cta{font-size:.76rem;padding:0 16px;min-height:44px}
+  .header-cta .icon{width:14px;height:14px}
+
+  /* スマホでは上部固定を2段重ねない：テーマナビは通常フローで置き、
+     スクロールしてヘッダー直下に来たときだけ薄くstickyにする */
+  .themenav-inner{gap:6px;height:var(--nav-h)}
+  .themenav-link{font-size:.75rem;padding:0 13px;min-height:40px}
+  .themenav-home{font-size:.74rem;padding:0 10px;min-height:40px}
+
+  .hero{padding:calc(var(--header-h) + 30px) 0 30px}
+  .hero-eyebrow{font-size:.7rem;padding:6px 13px;margin-bottom:16px}
+  .hero-sub{margin-bottom:22px;line-height:1.9}
+  .hero-cards{grid-template-columns:1fr;gap:9px;margin-bottom:22px}
+  .hero-card{flex-direction:row;align-items:center;gap:12px;padding:13px 14px}
+  .hero-card::before{top:10px;bottom:10px;left:0;right:auto;width:3px;height:auto;border-radius:0 3px 3px 0}
+  .hero-card-date{font-size:.86rem;min-width:74px;flex-shrink:0}
+  .hero-card-date span{display:inline;font-size:.66rem;margin-left:3px}
+  .hero-card-name{font-size:.86rem;flex:1}
+  .hero-card-scope{margin-top:0;font-size:.63rem;padding:3px 7px}
+  .hero-cta{flex-direction:column;gap:9px}
+  .btn{width:100%;font-size:.9rem;padding:14px 20px;min-height:50px}
+
+  .scroll-hint{display:flex}
+  .hayami{min-width:640px;font-size:.8rem}
+  .hayami th,.hayami td{padding:11px 11px}
+
+  .check-card{padding:20px 16px}
+  .check-item{padding:13px 14px;gap:10px}
+  .check-text{font-size:.86rem}
+
+  .theme{border-left-width:3px;margin-bottom:10px}
+  .theme-trigger{padding:16px 15px;gap:11px}
+  .theme-body{padding:16px 15px}
+  .theme-ico{width:36px;height:36px;border-radius:9px}
+  .theme-ico .icon{width:18px;height:18px}
+  .theme-meta{gap:6px;margin-bottom:6px}
+  .theme-date{font-size:.68rem;padding:3px 8px}
+  .theme-title{font-size:.98rem}
+  .theme-teaser{font-size:.79rem}
+  .theme-chev{width:18px;height:18px;margin-top:8px}
+  .theme-grid{grid-template-columns:1fr;gap:10px}
+  .theme-foot{gap:10px}
+  .theme-foot-note{margin-left:0;width:100%}
+  .detail-link{width:100%;justify-content:center;min-height:46px}
+  .src-link{padding:6px 0;min-height:34px;align-items:center}
+
+  .timeline{padding-left:26px}
+  .tl-item::before{left:-23px}
+
+  .cta-btns{flex-direction:column}
+  .cta-chip{width:100%;justify-content:center}
+  .related{padding:18px}
+  .related a{width:100%;justify-content:center;min-height:46px}
+  .footer-inner{flex-direction:column;gap:10px}
+
+  .sticky-cta{display:flex}
+}
+@media (min-width:641px){
+  .header-tel{display:inline-flex}
+}
+</style>
+<!-- JS無効時：フェードイン待ちで本文が透明のままにならないようにする -->
+<noscript><style>
+.reveal{opacity:1 !important;transform:none !important}
+.theme-body[hidden]{display:block !important}
+.theme-chev{display:none}
+.details-tools{display:none}
+</style></noscript>
+</head>
+<body>
+
+<!-- ============ SVG アイコンスプライト（外部CDN非依存） ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.9 8.9 0 0 1-3.8-.8L3 21l1.9-4.8A8.4 8.4 0 0 1 12 3.1a8.4 8.4 0 0 1 9 8.4z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 9.5 12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></symbol>
+  <symbol id="i-swipe" viewBox="0 0 24 24"><polyline points="9 6 3 12 9 18"/><polyline points="15 6 21 12 15 18"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></symbol>
+  <!-- テーマアイコン -->
+  <symbol id="i-t1" viewBox="0 0 24 24"><path d="M3 11v2a1 1 0 0 0 1 1h2l4 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></symbol>
+  <symbol id="i-t2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="14" y2="13"/><line x1="8" y1="17" x2="16" y2="17"/></symbol>
+  <symbol id="i-t3" viewBox="0 0 24 24"><path d="M7 4l5 6 5-6"/><line x1="12" y1="10" x2="12" y2="20"/><line x1="7" y1="12.5" x2="17" y2="12.5"/><line x1="7" y1="16" x2="17" y2="16"/></symbol>
+  <symbol id="i-t4" viewBox="0 0 24 24"><path d="M12 22s7-3.5 7-9V5.5L12 2.5 5 5.5V13c0 5.5 7 9 7 9z"/><polyline points="9 11.8 11.2 14 15 10"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="header">
+  <div class="header-inner container">
+    <a href="#top" class="header-brand">
+      <img src="aslogo.png" alt="" />
+      <span class="header-brand-name">アクエルド社会保険労務士法人<small>ACUERDO SR OFFICE</small></span>
+    </a>
+    <div class="header-actions">
+      <a href="tel:0927537550" class="header-tel" data-ev="tel_header"><svg class="icon"><use href="#i-phone"/></svg>092-753-7550</a>
+      <a href="#contact" class="header-cta" data-ev="cta_header"><svg class="icon"><use href="#i-chat"/></svg>相談する</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="container hero-content">
+    <span class="hero-eyebrow"><svg class="icon"><use href="#i-alert"/></svg>2026年10月〜12月 施行</span>
+    <h1 class="hero-title">2026年10月から12月に対応が必要な<br /><em>4つの人事労務改定</em></h1>
+    <p class="hero-sub">
+      カスハラ対策、労働条件通知書、最低賃金、こども性暴力防止法。<br class="pc-only" />
+      対象になる事業者も、やるべきことも、それぞれ違います。<strong>自社に関係する対応だけ</strong>を、施行前に整理しておきましょう。
+    </p>
+
+    <div class="hero-cards">
+      <a href="#kasuhara" class="hero-card" data-t="1" data-ev="hero_kasuhara">
+        <span class="hero-card-date">10/1<span>2026年</span></span>
+        <span class="hero-card-name">カスタマーハラスメント対策の義務化</span>
+        <span class="hero-card-scope scope-all">対象：ほぼ全事業者</span>
+      </a>
+      <a href="#tsuchisho" class="hero-card" data-t="2" data-ev="hero_tsuchisho">
+        <span class="hero-card-date">10/1<span>2026年</span></span>
+        <span class="hero-card-name">労働条件通知書の明示事項が追加</span>
+        <span class="hero-card-scope scope-all">対象：パート・有期を雇う事業者</span>
+      </a>
+      <a href="#saichin" class="hero-card" data-t="3" data-ev="hero_saichin">
+        <span class="hero-card-date">10月〜<span>都道府県別</span></span>
+        <span class="hero-card-name">令和8年度 最低賃金の改定</span>
+        <span class="hero-card-scope scope-all">対象：ほぼ全事業者</span>
+      </a>
+      <a href="#kodomo" class="hero-card" data-t="4" data-ev="hero_kodomo">
+        <span class="hero-card-date">12/25<span>2026年</span></span>
+        <span class="hero-card-name">こども性暴力防止法の施行</span>
+        <span class="hero-card-scope scope-ltd">対象：限定されます</span>
+      </a>
+    </div>
+
+    <div class="hero-cta">
+      <a href="#check" class="btn btn-primary" data-ev="hero_cta_check"><svg class="icon"><use href="#i-check"/></svg>自社に必要な対応を確認する</a>
+      <a href="#contact" class="btn btn-ghost" data-ev="hero_cta_contact"><svg class="icon"><use href="#i-chat"/></svg>改定対応を相談する</a>
+    </div>
+
+    <p class="hero-note">
+      ※本ページは <strong>2026年7月31日時点</strong>の公表情報をもとに、事業者向けの実務対応として整理したものです。<br />
+      最低賃金の確定額・発効日は都道府県ごとに決定されるため、本ページ掲載時点では「目安」段階の情報を含みます。
+    </p>
+  </div>
+</section>
+
+<!-- ============ テーマナビ（ハブでは目次 / 子ページでは横移動メニュー） ============
+     ヒーロー直下に置き、スクロールでヘッダー下に貼り付きます。
+     子ページへ展開する際は、href を "index.html#kasuhara" 等のパスに
+     置き換えるだけで、同じマークアップをそのまま使い回せます。
+     ============================================================================ -->
+<nav class="themenav" id="themenav" aria-label="4つの改定">
+  <div class="themenav-inner container">
+    <a href="#top" class="themenav-home"><svg class="icon"><use href="#i-home"/></svg>4改定まとめ</a>
+    <span class="themenav-sep" aria-hidden="true"></span>
+    <a href="#kasuhara"  class="themenav-link" data-t="1" data-ev="nav_kasuhara"><span class="dot"></span>カスハラ対策<span class="d">10/1</span></a>
+    <a href="#tsuchisho" class="themenav-link" data-t="2" data-ev="nav_tsuchisho"><span class="dot"></span>労働条件通知書<span class="d">10/1</span></a>
+    <a href="#saichin"   class="themenav-link" data-t="3" data-ev="nav_saichin"><span class="dot"></span>最低賃金<span class="d">10月〜</span></a>
+    <a href="#kodomo"    class="themenav-link" data-t="4" data-ev="nav_kodomo"><span class="dot"></span>こども性暴力防止法<span class="d">12/25</span></a>
+  </div>
+</nav>
+
+<!-- ============ 4改定 早見表 ============ -->
+<section class="section" id="hayami">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-label">QUICK REFERENCE</span>
+      <h2 class="section-title">4つの改定 早見表</h2>
+      <p class="section-desc">「対象になるか」「いつまでか」「何をするか」を横並びで比較できます。<strong>4つすべてが全事業者に関係するわけではありません。</strong></p>
+    </div>
+
+    <p class="scroll-hint"><svg class="icon"><use href="#i-swipe"/></svg>横にスクロールできます</p>
+
+    <div class="table-wrap reveal">
+      <table class="hayami">
+        <thead>
+          <tr><th>改定テーマ</th><th>対象となる事業者</th><th>実施時期</th><th>必要な対応</th><th>優先度</th></tr>
+        </thead>
+        <tbody>
+          <tr data-t="1">
+            <td class="th-theme"><span class="bar"></span><a href="#kasuhara">カスタマーハラスメント対策</a><small>改正労働施策総合推進法</small></td>
+            <td><span class="tag tag-all">ほぼ全事業者</span><small>業種・規模を問わず。中小企業の猶予期間はありません。</small></td>
+            <td><strong>2026年10月1日</strong><small>施行日から義務</small></td>
+            <td>方針の明確化と周知／相談窓口の設置／発生時の対応手順の整備<small>就業規則・ハラスメント防止規程の改定が実務の中心</small></td>
+            <td><span class="tag tag-hi">高</span><small>準備量が多い</small></td>
+          </tr>
+          <tr data-t="2">
+            <td class="th-theme"><span class="bar"></span><a href="#tsuchisho">労働条件通知書の変更</a><small>パート・有期雇用労働法施行規則</small></td>
+            <td><span class="tag tag-all">パート・有期を雇う事業者</span><small>2026年10月1日以降に新たに雇い入れる場合の通知書から。</small></td>
+            <td><strong>2026年10月1日</strong><small>以降の雇入れ分</small></td>
+            <td>通知書・雇用契約書の様式に明示事項を1項目追加<small>モデル労働条件通知書に合わせて差し替え</small></td>
+            <td><span class="tag tag-mid">中</span><small>作業量は小さい</small></td>
+          </tr>
+          <tr data-t="3">
+            <td class="th-theme"><span class="bar"></span><a href="#saichin">最低賃金の改定</a><small>令和8年度 地域別最低賃金</small></td>
+            <td><span class="tag tag-all">ほぼ全事業者</span><small>労働者を1人でも雇用していれば対象です。</small></td>
+            <td><strong>2026年10月以降</strong><small>発効日は都道府県ごとに決定</small></td>
+            <td>発効日時点で下回る従業員の洗い出し／時給・月給の改定<small>確定額の公表後に金額を確認</small></td>
+            <td><span class="tag tag-hi">高</span><small>未払賃金に直結</small></td>
+          </tr>
+          <tr data-t="4">
+            <td class="th-theme"><span class="bar"></span><a href="#kodomo">こども性暴力防止法</a><small>令和6年法律第69号</small></td>
+            <td><span class="tag tag-ltd">対象は限定されます</span><small>学校設置者等は義務。学習塾・スポーツクラブ等は<strong>認定を受けた場合</strong>に対象（認定は任意）。</small></td>
+            <td><strong>2026年12月25日</strong><small>施行</small></td>
+            <td>対象区分の確認／対処規程の策定／研修・早期把握の体制整備<small>義務対象はGビズID取得・事業者情報の事前登録が先行</small></td>
+            <td><span class="tag tag-hi">対象なら最優先</span><small>準備期間が長い</small></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">
+      ※最低賃金の金額・発効日は、中央最低賃金審議会の「目安」を参考に各都道府県で決定されます。本ページ掲載時点では確定していません。<br />
+      ※こども性暴力防止法は、すべての事業者が対象になるわけではありません。まず自社がどの区分にあたるかをご確認ください。
+    </p>
+  </div>
+</section>
+
+<!-- ============ 自社に関係あるかチェック ============ -->
+<section class="section alt" id="check">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-label">SELF CHECK</span>
+      <h2 class="section-title">自社に関係あるか、チェック</h2>
+      <p class="section-desc">当てはまるものにチェックを入れてください。関係する改定が下に表示されます。</p>
+    </div>
+
+    <div class="check-card reveal">
+      <div class="check-list">
+        <label class="check-item">
+          <input type="checkbox" data-themes="1,3" />
+          <span class="check-box"><svg class="icon"><use href="#i-check"/></svg></span>
+          <span class="check-text">従業員を1人でも雇用している</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" data-themes="2" />
+          <span class="check-box"><svg class="icon"><use href="#i-check"/></svg></span>
+          <span class="check-text">パート・アルバイト・契約社員など、パートタイム／有期雇用の従業員がいる（今後採用する予定を含む）</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" data-themes="1" />
+          <span class="check-box"><svg class="icon"><use href="#i-check"/></svg></span>
+          <span class="check-text">店舗・電話・訪問など、顧客と直接やりとりする業務がある</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" data-themes="1" />
+          <span class="check-box"><svg class="icon"><use href="#i-check"/></svg></span>
+          <span class="check-text">求人・採用活動を行っている、または今後行う予定がある</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" data-themes="3" />
+          <span class="check-box"><svg class="icon"><use href="#i-check"/></svg></span>
+          <span class="check-text">最低賃金に近い時給・月給で働いている従業員がいる</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" data-themes="4" />
+          <span class="check-box"><svg class="icon"><use href="#i-check"/></svg></span>
+          <span class="check-text">学校・保育所・認定こども園などを運営している</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" data-themes="4" />
+          <span class="check-box"><svg class="icon"><use href="#i-check"/></svg></span>
+          <span class="check-text">学習塾・スポーツクラブ・習い事教室・放課後児童クラブ・認可外保育施設など、こどもに継続的に教育・保育を行う事業をしている</span>
+        </label>
+      </div>
+
+      <div class="check-result">
+        <p class="check-result-head"><svg class="icon" style="width:17px;height:17px;color:var(--accent)"><use href="#i-list"/></svg>チェックの結果</p>
+        <p class="check-result-empty" id="checkEmpty">上のチェックボックスを選択すると、自社に関係する改定が表示されます。</p>
+        <div class="result-chips" id="checkChips"></div>
+        <div class="check-result-cta" id="checkCta">
+          <p><strong>該当する改定があります。</strong>施行日までに準備が必要な項目が含まれています。何から着手すればよいか分からない場合は、弊所までご相談ください。</p>
+          <a href="#contact" class="btn btn-primary btn-sm" data-ev="check_cta"><svg class="icon"><use href="#i-chat"/></svg>相談する</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 各テーマ詳細 ============ -->
+<section class="section" id="details">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-label">DETAILS</span>
+      <h2 class="section-title">改定ごとの内容と、会社がやること</h2>
+      <p class="section-desc">各改定について「何が変わるか」「対象」「いつまで」「会社がやること」の順に整理しました。見出しをタップすると詳細が開きます。</p>
+    </div>
+
+    <div class="details-tools reveal">
+      <button class="toggle-all" id="toggleAll" type="button" aria-pressed="false" data-ev="toggle_all">
+        <svg class="icon"><use href="#i-chev"/></svg><span id="toggleAllLabel">すべて開く</span>
+      </button>
+    </div>
+
+    <!-- ① カスハラ -->
+    <article class="theme reveal" id="kasuhara" data-t="1">
+      <h3 class="theme-h">
+        <button class="theme-trigger" type="button" aria-expanded="false" aria-controls="body-kasuhara" data-ev="open_kasuhara">
+          <span class="theme-ico"><svg class="icon"><use href="#i-t1"/></svg></span>
+          <span class="theme-head-text">
+            <span class="theme-title">カスタマーハラスメント対策の義務化</span>
+            <span class="theme-meta">
+              <span class="theme-date">2026年10月1日 施行</span>
+              <span class="tag tag-all">対象：ほぼ全事業者</span>
+            </span>
+            <span class="theme-teaser">顧客等からの迷惑行為に対する防止措置が、規模を問わず全事業主の義務に。就業規則・相談窓口の整備が必要です。</span>
+          </span>
+          <svg class="theme-chev icon"><use href="#i-chev"/></svg>
+        </button>
+      </h3>
+      <div class="theme-body" id="body-kasuhara" hidden>
+      <p class="theme-lead">
+        改正労働施策総合推進法（令和7年法律第63号）により、顧客等からの著しい迷惑行為＝カスタマーハラスメントから従業員を守るための雇用管理上の措置が、事業主の義務になります。あわせて、<strong>求職者等に対するセクシュアルハラスメント</strong>の防止措置も義務化されます。厚生労働省の指針が公表されており、業種・規模を問わずすべての事業主が対象で、中小企業の猶予期間は設けられていません。
+      </p>
+      <div class="theme-grid">
+        <div class="theme-box"><h4>対象</h4><p>業種・規模を問わず、すべての事業主。求人・採用活動を行う場合は、求職者等へのセクハラ対策も含まれます。</p></div>
+        <div class="theme-box"><h4>いつまで</h4><p>2026年10月1日の施行日時点で、措置を講じている状態にする必要があります。</p></div>
+      </div>
+      <div class="todo">
+        <h4><svg class="icon" style="width:15px;height:15px"><use href="#i-check"/></svg>会社がやること</h4>
+        <ol>
+          <li>カスハラに対する会社の方針を明確にし、従業員へ周知・啓発する（就業規則・ハラスメント防止規程への条項追加）</li>
+          <li>相談に応じ、適切に対応するための窓口を定め、従業員に周知する</li>
+          <li>発生時の事実確認・被害者への配慮・再発防止までの対応手順を整備する</li>
+        </ol>
+      </div>
+      <div class="theme-foot">
+        <a href="https://acuerdo-sr.github.io/column003/" class="detail-link" data-ev="detail_kasuhara">カスハラ対策を詳しく見る<svg class="icon"><use href="#i-arrow"/></svg></a>
+        <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyoukintou/seisaku06/" class="src-link" target="_blank" rel="noopener">厚生労働省の公式情報<svg class="icon"><use href="#i-ext"/></svg></a>
+      </div>
+      </div>
+    </article>
+
+    <!-- ② 労働条件通知書 -->
+    <article class="theme reveal" id="tsuchisho" data-t="2">
+      <h3 class="theme-h">
+        <button class="theme-trigger" type="button" aria-expanded="false" aria-controls="body-tsuchisho" data-ev="open_tsuchisho">
+          <span class="theme-ico"><svg class="icon"><use href="#i-t2"/></svg></span>
+          <span class="theme-head-text">
+            <span class="theme-title">労働条件通知書の明示事項が1項目追加</span>
+            <span class="theme-meta">
+              <span class="theme-date">2026年10月1日 施行</span>
+              <span class="tag tag-all">対象：パート・有期を雇う事業者</span>
+            </span>
+            <span class="theme-teaser">パート・有期を雇い入れる際の明示事項に一文が追加。様式の差し替えだけで済むため、4つの中では作業量が最小です。</span>
+          </span>
+          <svg class="theme-chev icon"><use href="#i-chev"/></svg>
+        </button>
+      </h3>
+      <div class="theme-body" id="body-tsuchisho" hidden>
+      <p class="theme-lead">
+        パートタイム・有期雇用労働法施行規則の改正により、パートタイム労働者・有期雇用労働者を雇い入れる際の労働条件の明示事項に、<strong>「通常の労働者との待遇の相違の内容・理由等について、説明を求めることができる旨」</strong>が追加されます。これまでの「昇給の有無」「退職手当の有無」「賞与の有無」「相談窓口」に続く5つ目の項目です。追加されるのは一文ですが、<strong>様式を差し替えないまま採用を続けると明示義務違反になり得る</strong>ため、10月1日までに準備しておく必要があります。
+      </p>
+      <div class="theme-grid">
+        <div class="theme-box"><h4>対象</h4><p>パートタイム労働者・有期雇用労働者を雇い入れる事業主。無期フルタイム（いわゆる正社員）の雇入れ時通知書は、今回の追加の対象外です。</p></div>
+        <div class="theme-box"><h4>いつまで</h4><p>2026年10月1日以降に新たに雇い入れる場合の労働条件通知書から適用されます。</p></div>
+      </div>
+      <div class="callout">
+        <svg class="icon"><use href="#i-alert"/></svg>
+        <p>記載する具体的な文言は、厚生労働省が公開している<strong>モデル労働条件通知書（2026年10月版）</strong>に合わせてください。自己流の文言で済ませず、公式様式をベースに差し替えることをおすすめします。</p>
+      </div>
+      <div class="todo">
+        <h4><svg class="icon" style="width:15px;height:15px"><use href="#i-check"/></svg>会社がやること</h4>
+        <ol>
+          <li>現在使っている労働条件通知書・雇用契約書の様式を洗い出す（採用ページ、人事システム、テンプレートも含めて）</li>
+          <li>モデル労働条件通知書に合わせて、追加される明示事項を様式に反映する</li>
+          <li>10月1日以降の採用で新様式を使うよう、採用担当・店舗・現場に周知する</li>
+        </ol>
+      </div>
+      <div class="theme-foot">
+        <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000144972.html" class="src-link" target="_blank" rel="noopener">厚生労働省 同一労働同一賃金 特集ページ（モデル様式あり）<svg class="icon"><use href="#i-ext"/></svg></a>
+        <span class="theme-foot-note">※詳細ページは準備中です。</span>
+      </div>
+      </div>
+    </article>
+
+    <!-- ③ 最低賃金 -->
+    <article class="theme reveal" id="saichin" data-t="3">
+      <h3 class="theme-h">
+        <button class="theme-trigger" type="button" aria-expanded="false" aria-controls="body-saichin" data-ev="open_saichin">
+          <span class="theme-ico"><svg class="icon"><use href="#i-t3"/></svg></span>
+          <span class="theme-head-text">
+            <span class="theme-title">令和8年度 地域別最低賃金の改定</span>
+            <span class="theme-meta">
+              <span class="theme-date">2026年10月以降（都道府県別）</span>
+              <span class="tag tag-all">対象：ほぼ全事業者</span>
+              <span class="tag tag-ltd">金額は未確定</span>
+            </span>
+            <span class="theme-teaser">目安はBランク56円（福岡県）。確定額と発効日は都道府県ごとに決まるため、公表後の確認が必要です。</span>
+          </span>
+          <svg class="theme-chev icon"><use href="#i-chev"/></svg>
+        </button>
+      </h3>
+      <div class="theme-body" id="body-saichin" hidden>
+      <p class="theme-lead">
+        2026年7月28日、中央最低賃金審議会が令和8年度の地域別最低賃金額改定の<strong>目安</strong>を答申しました。目安はAランク54円・Bランク56円・Cランク56円で、目安どおりに改定された場合の全国加重平均は1,176円です。ただし、<strong>実際の金額と発効日は都道府県ごとに決定される</strong>ため、現時点では確定していません。各都道府県の地方最低賃金審議会の答申を待って、自社の所在地の金額と発効日を確認してください。
+      </p>
+
+      <!-- ============================================================
+           ★ 最低賃金 データ更新ブロック（金額の更新はこの中だけ）
+           確定額が公表されたら、以下 3 セルの数値と .badge-est の表記、
+           および直後の callout を差し替えてください。
+           ============================================================ -->
+      <div class="wage">
+        <div class="wage-cell">
+          <h4>福岡県の現在額</h4>
+          <p class="wage-num">1,057<small>円</small></p>
+          <p>令和7年11月16日 発効</p>
+        </div>
+        <div class="wage-cell">
+          <h4>引き上げ額の目安（Bランク）</h4>
+          <p class="wage-num">+56<small>円</small></p>
+          <p>令和8年7月28日 答申。福岡県はBランクです。</p>
+        </div>
+        <div class="wage-cell est">
+          <h4>目安どおりの場合<span class="badge-est">未確定</span></h4>
+          <p class="wage-num">1,113<small>円 程度</small></p>
+          <p>あくまで目安に基づく参考値です。確定額ではありません。</p>
+        </div>
+      </div>
+      <div class="callout">
+        <svg class="icon"><use href="#i-alert"/></svg>
+        <p><strong>金額・発効日はまだ確定していません。</strong>福岡県の前年度（令和7年度）の発効日は11月16日でした。今年度も10月〜11月頃に発効する可能性がありますので、確定情報が公表され次第、本ページを更新します。福岡県以外に事業所がある場合は、各都道府県の金額もあわせてご確認ください。</p>
+      </div>
+      <!-- ============ ★ データ更新ブロック ここまで ============ -->
+
+      <div class="theme-grid">
+        <div class="theme-box"><h4>対象</h4><p>労働者を1人でも雇用しているすべての事業者。パート・アルバイトだけでなく、月給者も時間額に換算して確認が必要です。</p></div>
+        <div class="theme-box"><h4>いつまで</h4><p>自社の所在地の都道府県で定められた発効日まで。発効日以降は、下回っていると最低賃金法違反になります。</p></div>
+      </div>
+      <div class="todo">
+        <h4><svg class="icon" style="width:15px;height:15px"><use href="#i-check"/></svg>会社がやること</h4>
+        <ol>
+          <li>都道府県ごとの確定額と発効日を確認する（複数拠点がある場合は所在地ごとに）</li>
+          <li>発効日時点で最低賃金を下回る従業員を洗い出す（月給者は時間額に換算してチェック）</li>
+          <li>時給・月給の改定と、給与計算ソフト・雇用契約書への反映を行う</li>
+        </ol>
+      </div>
+      <div class="theme-foot">
+        <a href="https://www.mhlw.go.jp/stf/newpage_74920.html" class="src-link" target="_blank" rel="noopener">厚生労働省 令和8年度 地域別最低賃金額改定の目安について<svg class="icon"><use href="#i-ext"/></svg></a>
+        <span class="theme-foot-note">※確定額の公表後に更新します。</span>
+      </div>
+      </div>
+    </article>
+
+    <!-- ④ こども性暴力防止法 -->
+    <article class="theme reveal" id="kodomo" data-t="4">
+      <h3 class="theme-h">
+        <button class="theme-trigger" type="button" aria-expanded="false" aria-controls="body-kodomo" data-ev="open_kodomo">
+          <span class="theme-ico"><svg class="icon"><use href="#i-t4"/></svg></span>
+          <span class="theme-head-text">
+            <span class="theme-title">こども性暴力防止法（いわゆる日本版DBS）</span>
+            <span class="theme-meta">
+              <span class="theme-date">2026年12月25日 施行</span>
+              <span class="tag tag-ltd">対象：限定されます</span>
+            </span>
+            <span class="theme-teaser">学校設置者等は義務、学習塾・スポーツクラブ等は認定を受けた場合に対象。まず自社の区分の確認からです。</span>
+          </span>
+          <svg class="theme-chev icon"><use href="#i-chev"/></svg>
+        </button>
+      </h3>
+      <div class="theme-body" id="body-kodomo" hidden>
+      <p class="theme-lead">
+        こどもに接する業務に従事する人について、性犯罪歴の確認（犯罪事実確認）や、防止措置・安全確保措置を求める法律が2026年12月25日に施行されます。<strong>すべての事業者が対象になるわけではありません。</strong>学校・認可保育所などの「学校設置者等」は義務の対象、学習塾・スポーツクラブ・認可外保育施設・放課後児童クラブなどの「民間教育保育等事業者」は、国の認定を受けた場合に対象になります（認定を受けるかどうかは任意です）。
+      </p>
+      <div class="callout">
+        <svg class="icon"><use href="#i-alert"/></svg>
+        <p><strong>まず「自社がどの区分にあたるか」の確認から始めてください。</strong>義務対象（学校設置者等）は、施行日から犯罪事実確認の手続きが行えるよう、GビズIDの取得と事業者情報の事前登録が令和8年4月〜7月に予定されていました。未対応の場合は、所轄庁への確認をおすすめします。</p>
+      </div>
+      <div class="theme-grid">
+        <div class="theme-box"><h4>対象</h4><p><strong>義務：</strong>学校設置者等（学校、認可保育所 等）<br /><strong>認定制（任意）：</strong>民間教育保育等事業者（学習塾、スポーツクラブ、認可外保育施設、放課後児童クラブ 等）</p></div>
+        <div class="theme-box"><h4>いつまで</h4><p>2026年12月25日 施行。規程の策定・研修・体制整備には期間を要するため、4つの改定の中でもっとも早い着手が必要です。</p></div>
+      </div>
+      <div class="todo">
+        <h4><svg class="icon" style="width:15px;height:15px"><use href="#i-check"/></svg>会社がやること</h4>
+        <ol>
+          <li>自社が「義務対象」か「認定を受けられる事業者」か、それとも対象外かを確認する</li>
+          <li>対象となる場合、こどもへの性暴力等に関する対処規程を策定する</li>
+          <li>従事者への研修、被害の早期把握のための体制（相談・面談の仕組み）を整備する</li>
+        </ol>
+      </div>
+      <div class="theme-foot">
+        <a href="https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou" class="src-link" target="_blank" rel="noopener">こども家庭庁 こども性暴力防止法<svg class="icon"><use href="#i-ext"/></svg></a>
+        <span class="theme-foot-note">※詳細ページは準備中です。対象事業者の方はお問い合わせください。</span>
+      </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ 対応スケジュール ============ -->
+<section class="section alt" id="schedule">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-label">SCHEDULE</span>
+      <h2 class="section-title">いつ、何から着手するか</h2>
+      <p class="section-desc">4つの改定を時系列に並べると、10月1日に2つが重なります。9月に準備が集中しないよう、8月中に対象の洗い出しを終えておくのが安全です。</p>
+    </div>
+
+    <div class="timeline reveal">
+      <div class="tl-item">
+        <p class="tl-date">〜 2026年8月</p>
+        <p class="tl-body"><strong>対象の洗い出し。</strong>従業員数・雇用形態（パート／有期の有無）・事業内容から、4つのうちどれが自社に関係するかを確定させます。こどもに関わる事業がある場合は、この段階で区分の確認まで済ませます。</p>
+      </div>
+      <div class="tl-item">
+        <p class="tl-date">2026年9月</p>
+        <p class="tl-body"><strong>文書の準備。</strong>就業規則・ハラスメント防止規程へのカスハラ条項の追加、相談窓口の設計、労働条件通知書の様式差し替えを進めます。10月1日施行の2つは、この時点で形にしておきます。</p>
+      </div>
+      <div class="tl-item">
+        <p class="tl-date">2026年10月1日</p>
+        <p class="tl-body"><strong>カスハラ対策・求職者等セクハラ対策の義務化／労働条件通知書の新様式の運用開始。</strong>この日時点で措置が講じられている状態、新様式が使える状態にしておく必要があります。</p>
+      </div>
+      <div class="tl-item">
+        <p class="tl-date">2026年10月 〜 11月頃</p>
+        <p class="tl-body"><strong>最低賃金の改定対応。</strong>都道府県ごとの確定額・発効日の公表を受けて、対象者の洗い出しと賃金改定、給与計算ソフトへの反映を行います。発効日は都道府県によって異なります。</p>
+      </div>
+      <div class="tl-item">
+        <p class="tl-date">2026年11月 〜 12月25日</p>
+        <p class="tl-body"><strong>こども性暴力防止法への対応（対象事業者のみ）。</strong>対処規程の策定、従事者への研修、早期把握の体制整備を進めます。準備量が多いため、実際には8月〜9月からの着手をおすすめします。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 支援内容 ============ -->
+<section class="section" id="support">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-label">OUR SUPPORT</span>
+      <h2 class="section-title">アクエルドがお手伝いできること</h2>
+      <p class="section-desc">4つの改定は、就業規則・規程・通知書・賃金と、実務の中身がそれぞれ違います。自社に関係する部分だけを、まとめてご相談いただけます。</p>
+    </div>
+
+    <div class="support reveal">
+      <div class="support-item"><svg class="icon"><use href="#i-check"/></svg><div><b>就業規則・ハラスメント防止規程の改定</b><span>カスハラ条項の追加、御社の業種・実情に合わせた文案作成まで。</span></div></div>
+      <div class="support-item"><svg class="icon"><use href="#i-check"/></svg><div><b>カスハラ基本方針・相談窓口・対応マニュアルの整備</b><span>トップメッセージの文案、窓口の設計、現場が使える対応手順書まで。</span></div></div>
+      <div class="support-item"><svg class="icon"><use href="#i-check"/></svg><div><b>労働条件通知書・雇用契約書の様式見直し</b><span>10月1日以降の様式への差し替えと、既存様式全体の点検。</span></div></div>
+      <div class="support-item"><svg class="icon"><use href="#i-check"/></svg><div><b>最低賃金改定に伴う賃金チェック</b><span>発効日時点で下回る従業員の洗い出しと、改定案のご提案。</span></div></div>
+      <div class="support-item"><svg class="icon"><use href="#i-check"/></svg><div><b>こども性暴力防止法の対象確認・社内規程整備</b><span>義務対象／認定制のどちらにあたるかの確認から、規程・研修体制まで。</span></div></div>
+      <div class="support-item"><svg class="icon"><use href="#i-check"/></svg><div><b>従業員向けの周知・研修</b><span>規程を作って終わりにせず、現場に定着するところまで支援します。</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="section cta-section" id="contact">
+  <div class="container">
+    <div class="cta-box reveal">
+      <div class="cta-logo"><img src="aslogo.png" alt="アクエルド社会保険労務士法人" /></div>
+      <h2 class="cta-title">2026年秋冬の改定対応、<br class="sp-only" />お気軽にご相談ください</h2>
+      <p class="cta-desc">
+        「自社にはどれが関係するのか」「今の就業規則・通知書で足りているか」など、<br class="pc-only" />
+        現状の確認からご相談いただけます。施行直前はご依頼が集中する見込みです。お早めにどうぞ。
+      </p>
+      <div class="cta-btns">
+        <a href="tel:0927537550" class="btn btn-primary" data-ev="cta_tel"><svg class="icon"><use href="#i-phone"/></svg>電話で相談する</a>
+        <a href="tel:0927537550" class="btn btn-ghost" data-ev="cta_client"><svg class="icon"><use href="#i-chat"/></svg>顧問先の方は担当者まで</a>
+      </div>
+      <div class="cta-info">
+        <span class="cta-chip"><svg class="icon"><use href="#i-phone"/></svg>092-753-7550</span>
+        <span class="cta-chip"><svg class="icon"><use href="#i-clock"/></svg>平日 9:00〜18:00</span>
+        <span class="cta-chip"><svg class="icon"><use href="#i-pin"/></svg>福岡市中央区舞鶴1-2-8 セントラルビル4F</span>
+      </div>
+      <p class="cta-note">
+        ※本ページは、2026年7月31日時点で公表されている情報をもとに、事業者向けの実務対応として整理したものです。法令・指針の解釈を確定的に示すものではありません。<br />
+        ※最低賃金の最終的な金額・発効日は都道府県ごとに決定されます。必ず各都道府県労働局の公表情報をご確認ください。<br />
+        ※こども性暴力防止法は、対象となる事業者が法律で限定されています。自社が対象にあたるかは、こども家庭庁の公式情報または所轄庁にご確認ください。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 出典・関連ページ ============ -->
+<section class="section alt" id="sources">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-label">SOURCES</span>
+      <h2 class="section-title">参照した公式情報</h2>
+      <p class="section-desc">確認日：2026年7月31日</p>
+    </div>
+    <div class="sources reveal">
+      <div class="source-item"><svg class="icon"><use href="#i-ext"/></svg><div><b>カスタマーハラスメント対策</b>厚生労働省「職場におけるハラスメントの防止のために」<br /><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyoukintou/seisaku06/" target="_blank" rel="noopener">mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyoukintou/seisaku06/</a></div></div>
+      <div class="source-item"><svg class="icon"><use href="#i-ext"/></svg><div><b>労働条件通知書の変更</b>厚生労働省「同一労働同一賃金特集ページ」（モデル労働条件通知書・リーフレット）<br /><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000144972.html" target="_blank" rel="noopener">mhlw.go.jp/stf/seisakunitsuite/bunya/0000144972.html</a></div></div>
+      <div class="source-item"><svg class="icon"><use href="#i-ext"/></svg><div><b>最低賃金</b>厚生労働省「令和8年度地域別最低賃金額改定の目安について」<br /><a href="https://www.mhlw.go.jp/stf/newpage_74920.html" target="_blank" rel="noopener">mhlw.go.jp/stf/newpage_74920.html</a></div></div>
+      <div class="source-item"><svg class="icon"><use href="#i-ext"/></svg><div><b>こども性暴力防止法</b>こども家庭庁「こども性暴力防止法」<br /><a href="https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou" target="_blank" rel="noopener">cfa.go.jp/policies/child-safety/efforts/koseibouhou</a></div></div>
+    </div>
+
+    <div class="related reveal">
+      <p>2026年4月施行分の法改正まとめもご用意しています。<small>雇用保険料率、在職老齢年金、障害者法定雇用率、社会保険の適用拡大など、年度前半の改正はこちら。</small></p>
+      <a href="https://acuerdo-sr.github.io/column001/" data-ev="related_column001">令和8年度 法改正まとめを見る<svg class="icon"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <img src="aslogo.png" alt="" />
+    <div>
+      <p class="footer-name">アクエルド社会保険労務士法人</p>
+      <p>福岡市中央区舞鶴1-2-8 セントラルビル4F ｜ TEL 092-753-7550</p>
+    </div>
+    <div class="footer-copy"><p>&copy; 2026 アクエルド社会保険労務士法人 All Rights Reserved.</p></div>
+  </div>
+</footer>
+
+<!-- 下部固定CTA（スマホのみ。CTAセクション表示中は自動的に隠れます） -->
+<div class="sticky-cta" id="stickyCta">
+  <a href="tel:0927537550" class="s-tel" data-ev="sticky_tel"><svg class="icon"><use href="#i-phone"/></svg>電話</a>
+  <a href="#contact" class="s-main" data-ev="sticky_cta"><svg class="icon"><use href="#i-chat"/></svg>改定対応を相談する</a>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Article",
+      "headline":"2026年10月から12月に対応が必要な4つの人事労務改定",
+      "description":"カスタマーハラスメント対策の義務化、パート・有期の労働条件通知書の明示事項追加、令和8年度の最低賃金改定、こども性暴力防止法。対象事業者・時期・やることを社労士が整理しました。",
+      "inLanguage":"ja",
+      "datePublished":"2026-07-31",
+      "dateModified":"2026-07-31",
+      "author":{"@type":"Organization","name":"アクエルド社会保険労務士法人"},
+      "publisher":{"@type":"Organization","name":"アクエルド社会保険労務士法人"},
+      "about":[
+        {"@type":"Thing","name":"カスタマーハラスメント対策の義務化"},
+        {"@type":"Thing","name":"労働条件通知書の明示事項の追加"},
+        {"@type":"Thing","name":"令和8年度 地域別最低賃金の改定"},
+        {"@type":"Thing","name":"こども性暴力防止法"}
+      ]
+    },
+    {
+      "@type":"Organization",
+      "name":"アクエルド社会保険労務士法人",
+      "telephone":"+81-92-753-7550",
+      "address":{
+        "@type":"PostalAddress",
+        "addressCountry":"JP",
+        "addressRegion":"福岡県",
+        "addressLocality":"福岡市中央区",
+        "streetAddress":"舞鶴1-2-8 セントラルビル4F"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  /* ---------- 1. reveal ---------- */
+  var pending = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  function show(el) {
+    el.classList.add('on');
+    var i = pending.indexOf(el);
+    if (i !== -1) { pending.splice(i, 1); }
+  }
+  if ('IntersectionObserver' in window) {
+    var ro = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { show(e.target); ro.unobserve(e.target); }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+    pending.slice().forEach(function (el) { ro.observe(el); });
+  } else {
+    pending.slice().forEach(show);
+  }
+  // 保険：アンカーで一気に飛んだ場合、通過したセクションはIOが発火しないため
+  // スクロールのたびに「すでに画面より上／中にある」ものを拾って表示する
+  function sweepReveal() {
+    for (var i = pending.length - 1; i >= 0; i--) {
+      if (pending[i].getBoundingClientRect().top < window.innerHeight) { show(pending[i]); }
+    }
+  }
+
+  /* ---------- 2. テーマナビ：stuck 表現と現在地ハイライト ---------- */
+  var nav = document.getElementById('themenav');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.themenav-link'));
+  var sections = navLinks.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+
+  function cssPx(name, fallback) {
+    var v = parseInt(getComputedStyle(document.documentElement).getPropertyValue(name), 10);
+    return isNaN(v) ? fallback : v;
+  }
+
+  // ナビが実際にヘッダー下へ貼り付いた瞬間だけ .stuck を付ける（通常フローの番兵で判定）
+  var sentinel = document.createElement('div');
+  sentinel.style.cssText = 'height:1px;margin:0;padding:0';
+  sentinel.setAttribute('aria-hidden', 'true');
+  nav.parentNode.insertBefore(sentinel, nav);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (e) {
+      nav.classList.toggle('stuck', !e[0].isIntersecting);
+    }, { rootMargin: '-' + cssPx('--header-h', 64) + 'px 0px 0px 0px' }).observe(sentinel);
+  }
+
+  function setActive() {
+    var line = cssPx('--header-h', 64) + cssPx('--nav-h', 52) + 24;
+    var current = -1;
+    sections.forEach(function (sec, i) {
+      if (sec && sec.getBoundingClientRect().top <= line) current = i;
+    });
+    // 最後のテーマを通り過ぎた後（CTA以降）はハイライトを外す
+    var last = sections[sections.length - 1];
+    if (last && last.getBoundingClientRect().bottom < line) current = -1;
+    navLinks.forEach(function (a, i) { a.classList.toggle('active', i === current); });
+  }
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      window.requestAnimationFrame(function () { setActive(); sweepReveal(); ticking = false; });
+      ticking = true;
+    }
+  }, { passive: true });
+  setActive();
+  sweepReveal();
+
+  /* ---------- 3. テーマ詳細アコーディオン ---------- */
+  var triggers = Array.prototype.slice.call(document.querySelectorAll('.theme-trigger'));
+
+  function setOpen(trigger, open) {
+    var body = document.getElementById(trigger.getAttribute('aria-controls'));
+    trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (body) { body.hidden = !open; }
+  }
+  function openTheme(id) {
+    var t = document.querySelector('.theme-trigger[aria-controls="body-' + id + '"]');
+    if (t && t.getAttribute('aria-expanded') !== 'true') { setOpen(t, true); }
+  }
+  triggers.forEach(function (t) {
+    t.addEventListener('click', function () {
+      setOpen(t, t.getAttribute('aria-expanded') !== 'true');
+      syncToggleAll();
+    });
+  });
+
+  var toggleAll = document.getElementById('toggleAll');
+  var toggleAllLabel = document.getElementById('toggleAllLabel');
+  function syncToggleAll() {
+    var allOpen = triggers.every(function (t) { return t.getAttribute('aria-expanded') === 'true'; });
+    toggleAll.setAttribute('aria-pressed', allOpen ? 'true' : 'false');
+    toggleAllLabel.textContent = allOpen ? 'すべて閉じる' : 'すべて開く';
+  }
+  toggleAll.addEventListener('click', function () {
+    var open = toggleAll.getAttribute('aria-pressed') !== 'true';
+    triggers.forEach(function (t) { setOpen(t, open); });
+    syncToggleAll();
+  });
+
+  // テーマナビ／ヒーローカード／チェック結果から飛んできたら、該当テーマを自動で開く
+  var THEME_IDS = ['kasuhara', 'tsuchisho', 'saichin', 'kodomo'];
+  function openFromHash() {
+    var id = location.hash.replace('#', '');
+    if (THEME_IDS.indexOf(id) !== -1) { openTheme(id); syncToggleAll(); }
+  }
+  // preventDefault はしない。ここで同期的に開いておけば、ブラウザ既定の
+  // アンカー移動が更新後のレイアウト＋scroll-margin-top を見て正しく着地する。
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = a.getAttribute('href').slice(1);
+    if (THEME_IDS.indexOf(id) === -1) return;
+    openTheme(id);
+    syncToggleAll();
+  });
+  window.addEventListener('hashchange', openFromHash);
+  openFromHash();
+
+  /* ---------- 4. 自社チェック ---------- */
+  var THEMES = {
+    '1': { name: 'カスタマーハラスメント対策', date: '10/1' },
+    '2': { name: '労働条件通知書の変更',       date: '10/1' },
+    '3': { name: '最低賃金の改定',             date: '10月〜' },
+    '4': { name: 'こども性暴力防止法',         date: '12/25' }
+  };
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('.check-item input'));
+  var chipsEl = document.getElementById('checkChips');
+  var emptyEl = document.getElementById('checkEmpty');
+  var ctaEl = document.getElementById('checkCta');
+
+  function renderCheck() {
+    var hit = {};
+    boxes.forEach(function (b) {
+      if (b.checked) { b.getAttribute('data-themes').split(',').forEach(function (t) { hit[t] = true; }); }
+    });
+    var keys = Object.keys(hit).sort();
+    chipsEl.innerHTML = '';
+    if (!keys.length) {
+      emptyEl.style.display = '';
+      ctaEl.style.display = 'none';
+      return;
+    }
+    emptyEl.style.display = 'none';
+    ctaEl.style.display = 'flex';
+    keys.forEach(function (k) {
+      var a = document.createElement('a');
+      a.className = 'result-chip';
+      a.setAttribute('data-t', k);
+      a.href = '#' + ({ '1': 'kasuhara', '2': 'tsuchisho', '3': 'saichin', '4': 'kodomo' })[k];
+      a.innerHTML = '<span class="dot"></span>' + THEMES[k].name + '（' + THEMES[k].date + '）';
+      chipsEl.appendChild(a);
+    });
+  }
+  boxes.forEach(function (b) { b.addEventListener('change', renderCheck); });
+  renderCheck();
+
+  /* ---------- 5. 下部固定CTA（スマホ）：ヒーローを過ぎたら出す／CTA表示中は隠す ---------- */
+  var sticky = document.getElementById('stickyCta');
+  var contact = document.getElementById('contact');
+  var hero = document.querySelector('.hero');
+  var pastHero = false, inContact = false;
+  function syncSticky() { sticky.classList.toggle('show', pastHero && !inContact); }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (e) { pastHero = !e[0].isIntersecting; syncSticky(); },
+      { rootMargin: '-120px 0px 0px 0px' }).observe(hero);
+    new IntersectionObserver(function (e) { inContact = e[0].isIntersecting; syncSticky(); },
+      { threshold: 0.05 }).observe(contact);
+  }
+
+  /* ---------- 6. 計測（GA4 が入っていれば送る。無ければ何もしない） ---------- */
+  document.addEventListener('click', function (ev) {
+    var el = ev.target.closest('[data-ev]');
+    if (!el) return;
+    var name = el.getAttribute('data-ev');
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', 'lp_click', { lp: 'r8_autumn_matome', target: name });
+    } else if (Array.isArray(window.dataLayer)) {
+      window.dataLayer.push({ event: 'lp_click', lp: 'r8_autumn_matome', target: name });
+    }
+  });
+
+});
+</script>
+</body>
+</html>
